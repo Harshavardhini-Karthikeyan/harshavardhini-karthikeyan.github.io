@@ -6,13 +6,7 @@ Personal portfolio for a B2B and brand marketing professional, built as a respon
 
 Open `index.html` in a browser. The site uses plain HTML, CSS, and JavaScript with no build step or external dependencies.
 
-## Add a profile photo
-
-The original portrait was provided inline and was not available as a downloadable file in the repository session. To add it, place the image at `assets/professional-pic.jpg` and replace the `.portrait-art` element in `index.html` with:
-
-```html
-<img class="portrait-photo" src="assets/professional-pic.jpg" alt="Harshavardhini Karthikeyan">
-```
+The profile portrait is stored at `assets/professional-pic.jpg` and displayed in the home-page hero.
 
 ## Publish
 
